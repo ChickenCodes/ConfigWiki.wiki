@@ -4,4 +4,4 @@ Its so easy, just open the Config file (DO IT WITH NOTEPAD++ OR THIS WONT WORK!N
 
 ***
 
-Tip: If the plugin doesnt work any more after your changes, you did something wrong! :)
+Tip: If the plugin doesnt work any more after your changes, you did something wrong! :smile:
