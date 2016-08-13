@@ -4,4 +4,4 @@ Es ist einfach. Du musst nur die Config.yml Datei mit NotePad++ öffnen (https:/
 
 ***
 
-Tipp: Falls das Plugin nach deinen änderungen nicht mehr funktioniert, hast du was falsch gemacht!
+Tipp: Falls das Plugin nach deinen änderungen nicht mehr funktioniert, hast du was falsch gemacht! :smile: 
